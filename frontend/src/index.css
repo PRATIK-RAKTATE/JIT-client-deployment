@@ -1,0 +1,246 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Inventry Design System - Modern Inventory Management */
+
+@layer base {
+  :root {
+    /* Base Theme */
+    --background: 248 250 252 100%;
+    --foreground: 15 23 42 100%;
+
+    /* Card System */
+    --card: 0 0% 100%;
+    --card-foreground: 15 23 42 100%;
+
+    /* Popover System */
+    --popover: 0 0% 100%;
+    --popover-foreground: 15 23 42 100%;
+
+    /* Primary Brand Colors - Professional Blue */
+    --primary: 221 83% 53%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 221 83% 45%;
+    --primary-light: 221 83% 95%;
+
+    /* Secondary Colors */
+    --secondary: 215 20% 96%;
+    --secondary-foreground: 15 23 42 100%;
+    --secondary-hover: 215 20% 90%;
+
+    /* Semantic Colors */
+    --success: 159 84% 39%;
+    --success-foreground: 0 0% 100%;
+    --success-light: 159 84% 95%;
+
+    --warning: 43 89% 49%;
+    --warning-foreground: 0 0% 100%;
+    --warning-light: 43 89% 95%;
+
+    --error: 4 90% 58%;
+    --error-foreground: 0 0% 100%;
+    --error-light: 4 90% 95%;
+
+    --info: 199 89% 48%;
+    --info-foreground: 0 0% 100%;
+    --info-light: 199 89% 95%;
+
+    /* Neutral System */
+    --muted: 210 40% 96%;
+    --muted-foreground: 100 7% 43%;
+
+    --accent: 210 40% 96%;
+    --accent-foreground: 15 23 42 100%;
+
+    /* UI Elements */
+    --border: 215 20% 90%;
+    --input: 215 20% 90%;
+    --ring: 221 83% 53%;
+
+    /* Destructive */
+    --destructive: 4 90% 58%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-hover)));
+    --gradient-success: linear-gradient(135deg, hsl(var(--success)), hsl(159 84% 30%));
+    --gradient-card: linear-gradient(180deg, hsl(var(--card)), hsl(210 40% 98%));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--primary-hover)) 100%);
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+
+    /* Animations */
+    --transition-fast: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-normal: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-slow: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark Theme */
+    --background: 15 23 42 100%;
+    --foreground: 248 250 252 100%;
+
+    --card: 30 41 59 100%;
+    --card-foreground: 248 250 252 100%;
+
+    --popover: 30 41 59 100%;
+    --popover-foreground: 248 250 252 100%;
+
+    --primary: 221 83% 53%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 221 83% 60%;
+    --primary-light: 221 83% 15%;
+
+    --secondary: 30 41 59 100%;
+    --secondary-foreground: 248 250 252 100%;
+    --secondary-hover: 226 58% 21%;
+
+    --success: 159 84% 39%;
+    --warning: 43 89% 49%;
+    --error: 4 90% 58%;
+    --info: 199 89% 48%;
+
+    --muted: 226 58% 21%;
+    --muted-foreground: 148 163 184 100%;
+
+    --accent: 226 58% 21%;
+    --accent-foreground: 248 250 252 100%;
+
+    --destructive: 4 90% 58%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 226 58% 21%;
+    --input: 226 58% 21%;
+    --ring: 221 83% 53%;
+
+    /* Dark gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-hover)));
+    --gradient-card: linear-gradient(180deg, hsl(var(--card)), hsl(226 58% 15%));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(199 89% 48%) 100%);
+
+    --sidebar-background: 15 23 42 100%;
+    --sidebar-foreground: 248 250 252 100%;
+    --sidebar-primary: 221 83% 53%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 30 41 59 100%;
+    --sidebar-accent-foreground: 248 250 252 100%;
+    --sidebar-border: 30 41 59 100%;
+    --sidebar-ring: 221 83% 53%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-muted;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-border rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-muted-foreground/30;
+  }
+}
+
+@layer components {
+  /* Glass morphism effect */
+  .glass {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  /* Gradient text */
+  .gradient-text {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Card hover effects */
+  .card-hover {
+    transition: var(--transition-normal);
+  }
+
+  .card-hover:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-xl);
+  }
+
+  /* Metric cards */
+  .metric-card {
+    @apply bg-card border border-border rounded-xl p-6 shadow-sm;
+    background: var(--gradient-card);
+    transition: var(--transition-normal);
+  }
+
+  .metric-card:hover {
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-lg);
+  }
+
+  /* Button variants */
+  .btn-primary {
+    background: var(--gradient-primary);
+    @apply text-primary-foreground font-semibold px-6 py-3 rounded-lg;
+    transition: var(--transition-fast);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-md);
+  }
+
+  /* Status indicators */
+  .status-success {
+    @apply bg-success/10 text-success border border-success/20 px-3 py-1 rounded-full text-sm font-medium;
+  }
+
+  .status-warning {
+    @apply bg-warning/10 text-warning border border-warning/20 px-3 py-1 rounded-full text-sm font-medium;
+  }
+
+  .status-error {
+    @apply bg-error/10 text-error border border-error/20 px-3 py-1 rounded-full text-sm font-medium;
+  }
+}
