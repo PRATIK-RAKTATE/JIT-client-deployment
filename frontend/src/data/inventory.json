@@ -1,0 +1,201 @@
+[
+  { "id": "PRD001", "name": "Wireless Bluetooth Headphones", "category": "Electronics", "stock": 45, "price": 79.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+  { "id": "PRD002", "name": "Organic Green Tea", "category": "Food & Beverages", "stock": 8, "price": 12.5, "status": "Low Stock", "lastUpdated": "2025-01-14" },
+  { "id": "PRD003", "name": "Cotton T-Shirt", "category": "Clothing", "stock": 120, "price": 25, "status": "In Stock", "lastUpdated": "2025-01-15" },
+  { "id": "PRD004", "name": "Vitamin D Supplements", "category": "Health", "stock": 3, "price": 18.99, "status": "Critical", "lastUpdated": "2025-01-13" },
+  { "id": "PRD005", "name": "Ceramic Coffee Mug", "category": "Home & Kitchen", "stock": 67, "price": 15.75, "status": "In Stock", "lastUpdated": "2025-01-15" },
+
+  { "id": "PRD006", "name": "Gaming Mouse", "category": "Electronics", "stock": 32, "price": 49.99, "status": "In Stock", "lastUpdated": "2025-01-12" },
+  { "id": "PRD007", "name": "Mechanical Keyboard", "category": "Electronics", "stock": 12, "price": 129.99, "status": "Low Stock", "lastUpdated": "2025-01-11" },
+  { "id": "PRD008", "name": "Laptop Stand", "category": "Electronics", "stock": 54, "price": 39.99, "status": "In Stock", "lastUpdated": "2025-01-10" },
+  { "id": "PRD009", "name": "USB-C Hub", "category": "Electronics", "stock": 6, "price": 29.99, "status": "Low Stock", "lastUpdated": "2025-01-12" },
+  { "id": "PRD010", "name": "Portable SSD 1TB", "category": "Electronics", "stock": 4, "price": 149.99, "status": "Critical", "lastUpdated": "2025-01-09" },
+
+  { "id": "PRD011", "name": "Running Shoes", "category": "Footwear", "stock": 35, "price": 89.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+  { "id": "PRD012", "name": "Leather Wallet", "category": "Accessories", "stock": 17, "price": 45.5, "status": "In Stock", "lastUpdated": "2025-01-13" },
+  { "id": "PRD013", "name": "Men's Hoodie", "category": "Clothing", "stock": 9, "price": 39.99, "status": "Low Stock", "lastUpdated": "2025-01-12" },
+  { "id": "PRD014", "name": "Women's Jacket", "category": "Clothing", "stock": 14, "price": 59.99, "status": "Low Stock", "lastUpdated": "2025-01-13" },
+  { "id": "PRD015", "name": "Sports Cap", "category": "Accessories", "stock": 70, "price": 19.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+
+  { "id": "PRD016", "name": "Protein Powder", "category": "Health", "stock": 22, "price": 49.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+  { "id": "PRD017", "name": "Omega 3 Capsules", "category": "Health", "stock": 5, "price": 24.99, "status": "Critical", "lastUpdated": "2025-01-10" },
+  { "id": "PRD018", "name": "Yoga Mat", "category": "Fitness", "stock": 18, "price": 29.99, "status": "In Stock", "lastUpdated": "2025-01-12" },
+  { "id": "PRD019", "name": "Dumbbell Set", "category": "Fitness", "stock": 7, "price": 79.99, "status": "Low Stock", "lastUpdated": "2025-01-11" },
+  { "id": "PRD020", "name": "Resistance Bands", "category": "Fitness", "stock": 40, "price": 19.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+
+  { "id": "PRD021", "name": "Blender", "category": "Home Appliances", "stock": 15, "price": 59.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+  { "id": "PRD022", "name": "Air Fryer", "category": "Home Appliances", "stock": 6, "price": 129.99, "status": "Low Stock", "lastUpdated": "2025-01-12" },
+  { "id": "PRD023", "name": "Rice Cooker", "category": "Home Appliances", "stock": 10, "price": 89.99, "status": "Low Stock", "lastUpdated": "2025-01-11" },
+  { "id": "PRD024", "name": "Electric Kettle", "category": "Home Appliances", "stock": 33, "price": 34.99, "status": "In Stock", "lastUpdated": "2025-01-13" },
+  { "id": "PRD025", "name": "Toaster", "category": "Home Appliances", "stock": 21, "price": 29.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+
+  { "id": "PRD026", "name": "Office Chair", "category": "Furniture", "stock": 12, "price": 149.99, "status": "Low Stock", "lastUpdated": "2025-01-13" },
+  { "id": "PRD027", "name": "Standing Desk", "category": "Furniture", "stock": 5, "price": 299.99, "status": "Critical", "lastUpdated": "2025-01-12" },
+  { "id": "PRD028", "name": "Bookshelf", "category": "Furniture", "stock": 16, "price": 119.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+  { "id": "PRD029", "name": "Desk Lamp", "category": "Home & Kitchen", "stock": 28, "price": 24.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+  { "id": "PRD030", "name": "Wall Clock", "category": "Home & Kitchen", "stock": 19, "price": 22.5, "status": "In Stock", "lastUpdated": "2025-01-14" },
+
+  { "id": "PRD031", "name": "Notebook Pack", "category": "Stationery", "stock": 120, "price": 9.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+  { "id": "PRD032", "name": "Ballpoint Pens", "category": "Stationery", "stock": 200, "price": 6.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+  { "id": "PRD033", "name": "Highlighter Set", "category": "Stationery", "stock": 44, "price": 8.99, "status": "In Stock", "lastUpdated": "2025-01-13" },
+  { "id": "PRD034", "name": "Stapler", "category": "Stationery", "stock": 13, "price": 12.99, "status": "Low Stock", "lastUpdated": "2025-01-12" },
+  { "id": "PRD035", "name": "Desk Organizer", "category": "Stationery", "stock": 26, "price": 18.75, "status": "In Stock", "lastUpdated": "2025-01-14" },
+
+  { "id": "PRD036", "name": "Dog Food 5kg", "category": "Pet Supplies", "stock": 9, "price": 34.99, "status": "Low Stock", "lastUpdated": "2025-01-11" },
+  { "id": "PRD037", "name": "Cat Scratching Post", "category": "Pet Supplies", "stock": 7, "price": 29.99, "status": "Low Stock", "lastUpdated": "2025-01-10" },
+  { "id": "PRD038", "name": "Bird Cage", "category": "Pet Supplies", "stock": 4, "price": 79.99, "status": "Critical", "lastUpdated": "2025-01-09" },
+  { "id": "PRD039", "name": "Fish Tank Filter", "category": "Pet Supplies", "stock": 11, "price": 22.99, "status": "Low Stock", "lastUpdated": "2025-01-12" },
+  { "id": "PRD040", "name": "Pet Grooming Kit", "category": "Pet Supplies", "stock": 25, "price": 19.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+
+  { "id": "PRD041", "name": "LED Strip Lights", "category": "Electronics", "stock": 38, "price": 17.99, "status": "In Stock", "lastUpdated": "2025-01-13" },
+  { "id": "PRD042", "name": "Smart Plug", "category": "Electronics", "stock": 16, "price": 21.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+  { "id": "PRD043", "name": "Security Camera", "category": "Electronics", "stock": 6, "price": 89.99, "status": "Low Stock", "lastUpdated": "2025-01-12" },
+  { "id": "PRD044", "name": "Router WiFi 6", "category": "Electronics", "stock": 5, "price": 159.99, "status": "Critical", "lastUpdated": "2025-01-10" },
+  { "id": "PRD045", "name": "Tablet Stand", "category": "Electronics", "stock": 29, "price": 14.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+
+  { "id": "PRD046", "name": "Glass Water Bottle", "category": "Home & Kitchen", "stock": 55, "price": 12.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+  { "id": "PRD047", "name": "Knife Set", "category": "Home & Kitchen", "stock": 18, "price": 44.99, "status": "In Stock", "lastUpdated": "2025-01-13" },
+
+
+  { "id": "PRD048", "name": "Floor Cleaning Mop", "category": "Home & Kitchen", "stock": 41, "price": 19.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+  { "id": "PRD049", "name": "Laundry Basket", "category": "Home & Kitchen", "stock": 22, "price": 14.5, "status": "In Stock", "lastUpdated": "2025-01-13" },
+  { "id": "PRD050", "name": "Water Purifier", "category": "Home Appliances", "stock": 6, "price": 199.99, "status": "Low Stock", "lastUpdated": "2025-01-12" },
+
+  { "id": "PRD051", "name": "Smartphone Tripod", "category": "Electronics", "stock": 33, "price": 24.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+  { "id": "PRD052", "name": "Bluetooth Speaker", "category": "Electronics", "stock": 18, "price": 59.99, "status": "In Stock", "lastUpdated": "2025-01-13" },
+  { "id": "PRD053", "name": "Noise Cancelling Earbuds", "category": "Electronics", "stock": 7, "price": 89.99, "status": "Low Stock", "lastUpdated": "2025-01-12" },
+  { "id": "PRD054", "name": "Power Bank 20000mAh", "category": "Electronics", "stock": 4, "price": 39.99, "status": "Critical", "lastUpdated": "2025-01-11" },
+
+  { "id": "PRD055", "name": "Men's Jeans", "category": "Clothing", "stock": 27, "price": 49.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+  { "id": "PRD056", "name": "Women's Dress", "category": "Clothing", "stock": 13, "price": 69.99, "status": "Low Stock", "lastUpdated": "2025-01-13" },
+  { "id": "PRD057", "name": "Winter Gloves", "category": "Clothing", "stock": 9, "price": 14.99, "status": "Low Stock", "lastUpdated": "2025-01-12" },
+
+  { "id": "PRD058", "name": "Herbal Shampoo", "category": "Health", "stock": 36, "price": 11.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+  { "id": "PRD059", "name": "Face Wash", "category": "Health", "stock": 25, "price": 9.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+  { "id": "PRD060", "name": "Multivitamin Tablets", "category": "Health", "stock": 5, "price": 19.99, "status": "Critical", "lastUpdated": "2025-01-12" },
+
+  { "id": "PRD061", "name": "Skipping Rope", "category": "Fitness", "stock": 42, "price": 8.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+  { "id": "PRD062", "name": "Kettlebell", "category": "Fitness", "stock": 11, "price": 34.99, "status": "Low Stock", "lastUpdated": "2025-01-13" },
+  { "id": "PRD063", "name": "Foam Roller", "category": "Fitness", "stock": 16, "price": 21.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+
+  { "id": "PRD064", "name": "Electric Iron", "category": "Home Appliances", "stock": 19, "price": 29.99, "status": "In Stock", "lastUpdated": "2025-01-13" },
+  { "id": "PRD065", "name": "Vacuum Cleaner", "category": "Home Appliances", "stock": 7, "price": 149.99, "status": "Low Stock", "lastUpdated": "2025-01-12" },
+  { "id": "PRD066", "name": "Ceiling Fan", "category": "Home Appliances", "stock": 3, "price": 89.99, "status": "Critical", "lastUpdated": "2025-01-11" },
+
+  { "id": "PRD067", "name": "Sofa Cover", "category": "Furniture", "stock": 23, "price": 39.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+  { "id": "PRD068", "name": "Wooden Table", "category": "Furniture", "stock": 6, "price": 199.99, "status": "Low Stock", "lastUpdated": "2025-01-12" },
+  { "id": "PRD069", "name": "Bedside Drawer", "category": "Furniture", "stock": 4, "price": 129.99, "status": "Critical", "lastUpdated": "2025-01-11" },
+
+  { "id": "PRD070", "name": "Sticky Notes", "category": "Stationery", "stock": 80, "price": 4.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+  { "id": "PRD071", "name": "Whiteboard Marker", "category": "Stationery", "stock": 34, "price": 7.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+  { "id": "PRD072", "name": "Paper Clips", "category": "Stationery", "stock": 150, "price": 3.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+
+  { "id": "PRD073", "name": "Dog Leash", "category": "Pet Supplies", "stock": 12, "price": 14.99, "status": "Low Stock", "lastUpdated": "2025-01-13" },
+  { "id": "PRD074", "name": "Cat Food Pack", "category": "Pet Supplies", "stock": 9, "price": 19.99, "status": "Low Stock", "lastUpdated": "2025-01-12" },
+  { "id": "PRD075", "name": "Pet Water Bowl", "category": "Pet Supplies", "stock": 38, "price": 9.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+
+  { "id": "PRD076", "name": "Extension Cord", "category": "Electronics", "stock": 44, "price": 12.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+  { "id": "PRD077", "name": "HDMI Cable", "category": "Electronics", "stock": 58, "price": 10.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+  { "id": "PRD078", "name": "Laptop Backpack", "category": "Accessories", "stock": 21, "price": 49.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+
+  { "id": "PRD079", "name": "Travel Pillow", "category": "Accessories", "stock": 17, "price": 18.99, "status": "In Stock", "lastUpdated": "2025-01-13" },
+  { "id": "PRD080", "name": "Sunglasses", "category": "Accessories", "stock": 14, "price": 29.99, "status": "Low Stock", "lastUpdated": "2025-01-12" },
+
+  { "id": "PRD081", "name": "Cooking Oil 1L", "category": "Food & Beverages", "stock": 60, "price": 12.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+  { "id": "PRD082", "name": "Basmati Rice 5kg", "category": "Food & Beverages", "stock": 18, "price": 24.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+  { "id": "PRD083", "name": "Instant Noodles Pack", "category": "Food & Beverages", "stock": 120, "price": 6.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+
+  { "id": "PRD084", "name": "Chocolate Box", "category": "Food & Beverages", "stock": 11, "price": 14.99, "status": "Low Stock", "lastUpdated": "2025-01-13" },
+  { "id": "PRD085", "name": "Energy Drink", "category": "Food & Beverages", "stock": 7, "price": 3.99, "status": "Low Stock", "lastUpdated": "2025-01-12" },
+
+  { "id": "PRD086", "name": "Hand Wash Liquid", "category": "Health", "stock": 39, "price": 5.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+  { "id": "PRD087", "name": "Sanitizer Bottle", "category": "Health", "stock": 26, "price": 4.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+
+  { "id": "PRD088", "name": "Bath Towel", "category": "Home & Kitchen", "stock": 31, "price": 12.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+  { "id": "PRD089", "name": "Curtains Set", "category": "Home & Kitchen", "stock": 10, "price": 34.99, "status": "Low Stock", "lastUpdated": "2025-01-13" },
+
+  { "id": "PRD090", "name": "Table Fan", "category": "Home Appliances", "stock": 8, "price": 44.99, "status": "Low Stock", "lastUpdated": "2025-01-12" },
+  { "id": "PRD091", "name": "Room Heater", "category": "Home Appliances", "stock": 3, "price": 79.99, "status": "Critical", "lastUpdated": "2025-01-11" },
+
+  { "id": "PRD092", "name": "Gym Bag", "category": "Fitness", "stock": 20, "price": 29.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+  { "id": "PRD093", "name": "Sports Bottle", "category": "Fitness", "stock": 47, "price": 9.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+
+  { "id": "PRD094", "name": "Laptop Sleeve", "category": "Accessories", "stock": 13, "price": 19.99, "status": "Low Stock", "lastUpdated": "2025-01-13" },
+  { "id": "PRD095", "name": "Key Organizer", "category": "Accessories", "stock": 24, "price": 15.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+
+  { "id": "PRD096", "name": "LED Bulb Pack", "category": "Electronics", "stock": 65, "price": 11.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+  { "id": "PRD097", "name": "Smart Watch", "category": "Electronics", "stock": 5, "price": 129.99, "status": "Critical", "lastUpdated": "2025-01-12" },
+
+
+  
+  { "id": "PRD098", "name": "Electric Toothbrush", "category": "Health", "stock": 28, "price": 34.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+  { "id": "PRD099", "name": "Hair Dryer", "category": "Health", "stock": 12, "price": 49.99, "status": "Low Stock", "lastUpdated": "2025-01-13" },
+  { "id": "PRD100", "name": "Digital Thermometer", "category": "Health", "stock": 6, "price": 14.99, "status": "Low Stock", "lastUpdated": "2025-01-12" },
+
+  { "id": "PRD101", "name": "Gaming Headset", "category": "Electronics", "stock": 22, "price": 79.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+  { "id": "PRD102", "name": "Webcam HD", "category": "Electronics", "stock": 9, "price": 39.99, "status": "Low Stock", "lastUpdated": "2025-01-13" },
+  { "id": "PRD103", "name": "Monitor 24 inch", "category": "Electronics", "stock": 4, "price": 179.99, "status": "Critical", "lastUpdated": "2025-01-12" },
+
+  { "id": "PRD104", "name": "Men's Formal Shirt", "category": "Clothing", "stock": 35, "price": 29.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+  { "id": "PRD105", "name": "Women's Skirt", "category": "Clothing", "stock": 16, "price": 34.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+  { "id": "PRD106", "name": "Denim Jacket", "category": "Clothing", "stock": 8, "price": 69.99, "status": "Low Stock", "lastUpdated": "2025-01-13" },
+
+  { "id": "PRD107", "name": "Cooking Pan Set", "category": "Home & Kitchen", "stock": 19, "price": 89.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+  { "id": "PRD108", "name": "Non-stick Frying Pan", "category": "Home & Kitchen", "stock": 11, "price": 24.99, "status": "Low Stock", "lastUpdated": "2025-01-13" },
+  { "id": "PRD109", "name": "Storage Containers", "category": "Home & Kitchen", "stock": 27, "price": 19.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+
+  { "id": "PRD110", "name": "Push-up Bars", "category": "Fitness", "stock": 14, "price": 21.99, "status": "Low Stock", "lastUpdated": "2025-01-13" },
+  { "id": "PRD111", "name": "Treadmill", "category": "Fitness", "stock": 3, "price": 499.99, "status": "Critical", "lastUpdated": "2025-01-12" },
+  { "id": "PRD112", "name": "Exercise Bike", "category": "Fitness", "stock": 5, "price": 399.99, "status": "Critical", "lastUpdated": "2025-01-11" },
+
+  { "id": "PRD113", "name": "Microwave Oven", "category": "Home Appliances", "stock": 10, "price": 129.99, "status": "Low Stock", "lastUpdated": "2025-01-13" },
+  { "id": "PRD114", "name": "Dishwasher", "category": "Home Appliances", "stock": 4, "price": 349.99, "status": "Critical", "lastUpdated": "2025-01-12" },
+  { "id": "PRD115", "name": "Induction Cooktop", "category": "Home Appliances", "stock": 17, "price": 79.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+
+  { "id": "PRD116", "name": "Coffee Table", "category": "Furniture", "stock": 9, "price": 119.99, "status": "Low Stock", "lastUpdated": "2025-01-13" },
+  { "id": "PRD117", "name": "Dining Chair", "category": "Furniture", "stock": 21, "price": 59.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+  { "id": "PRD118", "name": "Wardrobe Closet", "category": "Furniture", "stock": 2, "price": 499.99, "status": "Critical", "lastUpdated": "2025-01-11" },
+
+  { "id": "PRD119", "name": "Sketch Book", "category": "Stationery", "stock": 48, "price": 12.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+  { "id": "PRD120", "name": "Color Pencils", "category": "Stationery", "stock": 33, "price": 9.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+  { "id": "PRD121", "name": "Glue Stick Pack", "category": "Stationery", "stock": 18, "price": 6.99, "status": "In Stock", "lastUpdated": "2025-01-13" },
+
+  { "id": "PRD122", "name": "Pet Carrier Bag", "category": "Pet Supplies", "stock": 7, "price": 39.99, "status": "Low Stock", "lastUpdated": "2025-01-12" },
+  { "id": "PRD123", "name": "Aquarium Tank", "category": "Pet Supplies", "stock": 3, "price": 129.99, "status": "Critical", "lastUpdated": "2025-01-11" },
+  { "id": "PRD124", "name": "Dog Toys Set", "category": "Pet Supplies", "stock": 29, "price": 19.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+
+  { "id": "PRD125", "name": "Wireless Charger", "category": "Electronics", "stock": 37, "price": 24.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+  { "id": "PRD126", "name": "Smart Bulb", "category": "Electronics", "stock": 15, "price": 17.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+  { "id": "PRD127", "name": "Drone Camera", "category": "Electronics", "stock": 4, "price": 299.99, "status": "Critical", "lastUpdated": "2025-01-12" },
+
+  { "id": "PRD128", "name": "Handbag", "category": "Accessories", "stock": 20, "price": 59.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+  { "id": "PRD129", "name": "Wrist Watch", "category": "Accessories", "stock": 11, "price": 89.99, "status": "Low Stock", "lastUpdated": "2025-01-13" },
+  { "id": "PRD130", "name": "Travel Backpack", "category": "Accessories", "stock": 8, "price": 74.99, "status": "Low Stock", "lastUpdated": "2025-01-12" },
+
+  { "id": "PRD131", "name": "Milk Powder", "category": "Food & Beverages", "stock": 42, "price": 14.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+  { "id": "PRD132", "name": "Breakfast Cereal", "category": "Food & Beverages", "stock": 25, "price": 9.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+  { "id": "PRD133", "name": "Peanut Butter", "category": "Food & Beverages", "stock": 13, "price": 7.99, "status": "Low Stock", "lastUpdated": "2025-01-13" },
+
+  { "id": "PRD134", "name": "Shower Curtain", "category": "Home & Kitchen", "stock": 17, "price": 18.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+  { "id": "PRD135", "name": "Bathroom Mat", "category": "Home & Kitchen", "stock": 28, "price": 12.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+
+  { "id": "PRD136", "name": "Ceiling Light", "category": "Home Appliances", "stock": 14, "price": 49.99, "status": "Low Stock", "lastUpdated": "2025-01-13" },
+  { "id": "PRD137", "name": "Water Heater", "category": "Home Appliances", "stock": 6, "price": 149.99, "status": "Low Stock", "lastUpdated": "2025-01-12" },
+
+  { "id": "PRD138", "name": "Adjustable Dumbbells", "category": "Fitness", "stock": 5, "price": 199.99, "status": "Critical", "lastUpdated": "2025-01-11" },
+  { "id": "PRD139", "name": "Pull-up Bar", "category": "Fitness", "stock": 18, "price": 39.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+
+  { "id": "PRD140", "name": "Laptop Cooling Pad", "category": "Electronics", "stock": 31, "price": 29.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+  { "id": "PRD141", "name": "External Hard Drive", "category": "Electronics", "stock": 9, "price": 99.99, "status": "Low Stock", "lastUpdated": "2025-01-13" },
+
+  { "id": "PRD142", "name": "Office Desk", "category": "Furniture", "stock": 7, "price": 199.99, "status": "Low Stock", "lastUpdated": "2025-01-12" },
+  { "id": "PRD143", "name": "Recliner Chair", "category": "Furniture", "stock": 3, "price": 349.99, "status": "Critical", "lastUpdated": "2025-01-11" },
+
+  { "id": "PRD144", "name": "File Folder Set", "category": "Stationery", "stock": 52, "price": 11.99, "status": "In Stock", "lastUpdated": "2025-01-15" },
+  { "id": "PRD145", "name": "Calculator", "category": "Stationery", "stock": 23, "price": 19.99, "status": "In Stock", "lastUpdated": "2025-01-14" },
+
+  { "id": "PRD146", "name": "Dog Bed", "category": "Pet Supplies", "stock": 10, "price": 39.99, "status": "Low Stock", "lastUpdated": "2025-01-13" },
+  { "id": "PRD147", "name": "Cat Litter Box", "category": "Pet Supplies", "stock": 6, "price": 29.99, "status": "Low Stock", "lastUpdated": "2025-01-12" }
+
+
+]

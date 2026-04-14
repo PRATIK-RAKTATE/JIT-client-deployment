@@ -20,16 +20,16 @@ const Login = () => {
     setIsLoading(true);
 
     // Demo credentials
-    if (email === "admin@inventry.com" && password === "admin123") {
+    if (email === "admin@Inventory.com" && password === "admin123") {
       toast({
         title: "Login successful!",
-        description: "Welcome to Inventry dashboard.",
+        description: "Welcome to Inventory dashboard.",
       });
       navigate("/dashboard");
     } else {
       toast({
         title: "Login failed",
-        description: "Invalid credentials. Try admin@inventry.com / admin123",
+        description: "Invalid credentials. Try admin@Inventory.com / admin123",
         variant: "destructive",
       });
     }
@@ -45,7 +45,7 @@ const Login = () => {
           <div className="inline-flex items-center justify-center w-16 h-16 bg-primary rounded-2xl mb-4 shadow-lg">
             <Package className="w-8 h-8 text-primary-foreground" />
           </div>
-          <h1 className="text-3xl font-bold gradient-text">Inventry</h1>
+          <h1 className="text-3xl font-bold gradient-text">Inventory</h1>
           <p className="text-muted-foreground mt-2">Smart Inventory Management</p>
         </div>
 
@@ -54,7 +54,7 @@ const Login = () => {
           <CardHeader className="text-center pb-6">
             <CardTitle className="text-2xl font-bold">Welcome Back</CardTitle>
             <CardDescription>
-              Sign in to your Inventry dashboard
+              Sign in to your Inventory dashboard
             </CardDescription>
           </CardHeader>
           <CardContent>
@@ -66,7 +66,7 @@ const Login = () => {
                 <Input
                   id="email"
                   type="email"
-                  placeholder="admin@inventry.com"
+                  placeholder="admin@Inventory.com"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   className="h-12 bg-background/50 border-border/50 focus:border-primary"
@@ -120,7 +120,7 @@ const Login = () => {
                 <div>
                   <p className="text-sm font-medium text-info">Demo Credentials</p>
                   <p className="text-xs text-info/80 mt-1">
-                    Email: admin@inventry.com<br />
+                    Email: admin@Inventory.com<br />
                     Password: admin123
                   </p>
                 </div>
@@ -131,7 +131,7 @@ const Login = () => {
 
         {/* Footer */}
         <div className="text-center mt-8 text-sm text-muted-foreground">
-          <p>© 2025 Inventry. All rights reserved.</p>
+          <p>© 2025 Inventory. All rights reserved.</p>
         </div>
       </div>
     </div>

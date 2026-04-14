@@ -54,7 +54,7 @@ const DashboardLayout = ({ children }: DashboardLayoutProps) => {
   };
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen flex bg-background  ">
       {/* Mobile sidebar overlay */}
       {sidebarOpen && (
         <div
@@ -70,11 +70,11 @@ const DashboardLayout = ({ children }: DashboardLayoutProps) => {
         <div className="flex h-full flex-col">
           {/* Logo and close button */}
           <div className="flex h-16 items-center justify-between px-6 border-b border-sidebar-border">
-            <div className="flex items-center gap-3">
-              <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
+            <div className="flex  items-center gap-3">
+              <div className="w-8  h-8 bg-primary rounded-lg flex items-center justify-center">
                 <Package className="w-5 h-5 text-primary-foreground" />
               </div>
-              <span className="text-xl font-bold text-sidebar-foreground">Inventry</span>
+              <span className="text-xl font-bold text-sidebar-foreground">Inventory</span>
             </div>
             <Button
               variant="ghost"
@@ -87,7 +87,7 @@ const DashboardLayout = ({ children }: DashboardLayoutProps) => {
           </div>
 
           {/* Navigation */}
-          <nav className="flex-1 px-4 py-6 space-y-2">
+          <nav className=" inline flex-1 px-4 py-6 space-y-2">
             {navigation.map((item) => (
               <Button
                 key={item.name}
@@ -118,7 +118,7 @@ const DashboardLayout = ({ children }: DashboardLayoutProps) => {
                   </Avatar>
                   <div className="text-left">
                     <div className="text-sm font-medium text-sidebar-foreground">Admin User</div>
-                    <div className="text-xs text-sidebar-foreground/60">admin@inventry.com</div>
+                    <div className="text-xs text-sidebar-foreground/60">admin@Inventory.com</div>
                   </div>
                 </Button>
               </DropdownMenuTrigger>
@@ -149,7 +149,7 @@ const DashboardLayout = ({ children }: DashboardLayoutProps) => {
       </div>
 
       {/* Main content */}
-      <div className="lg:pl-72">
+      <div className="lg:pl-48">
         {/* Top bar */}
         <header className="sticky top-0 z-40 bg-background/80 backdrop-blur-sm border-b border-border">
           <div className="flex h-16 items-center justify-between px-6">

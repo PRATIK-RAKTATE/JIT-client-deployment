@@ -12,6 +12,7 @@ import {customerRoute} from "./routes/customer.route.js";
 import {cartRoutes} from "./routes/cart.route.js";
 import {orderRoutes} from "./routes/order.route.js";
 import scanRoutes from "./routes/scan.route.js";
+import { analysisRoutes } from "./routes/analysis.route.js";
 
 
 
@@ -60,6 +61,9 @@ export function createApp() {
   app.use("/api/orders", orderRoutes);
 
   app.use("/api/scans", scanRoutes);
+
+  // mount analysis routes
+  app.use("/api/analysis", analysisRoutes);
 
   // Error handling
   app.use(notFoundHandler);
